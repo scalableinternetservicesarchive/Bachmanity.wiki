@@ -8,7 +8,9 @@ docker-compose up
 
  - migrate the production DB
 ```bash
+docker-compose up -d pg
 docker-compose run bachmanity-server rails db:migrate RAILS_ENV=production
+docker-compose down 
 ```
  - run the elastic beanstalk deployment 
 ```
