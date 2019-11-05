@@ -12,6 +12,12 @@ docker-compose up -d pg
 docker-compose run bachmanity-server rails db:migrate RAILS_ENV=production
 docker-compose down 
 ```
+
+## Elastic Beanstalk
+ - create the initial deployment
+```
+eb create -db.engine postgres -db.i db.t2.micro -db.user u --envvars SECRET_KEY_BASE=Hooli --single Bachmanity
+```
  - run the elastic beanstalk deployment 
 ```
 eb deploy --profile cs291
