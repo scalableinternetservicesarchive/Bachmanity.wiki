@@ -22,3 +22,9 @@ eb create -db.engine postgres -db.i db.t2.micro -db.user u --envvars SECRET_KEY_
 ```
 eb deploy --profile cs291
 ```
+
+## Tsung
+- start Tsung, deployed at http://localhost:8091
+```
+tsung -kf tsimple.xml start
+```
