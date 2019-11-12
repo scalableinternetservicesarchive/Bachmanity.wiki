@@ -25,6 +25,7 @@ eb deploy --profile cs291
 
 ## Tsung
 - start Tsung, deployed at http://localhost:8091
+- user manual for Tsung here: http://tsung.erlang-projects.org/user_manual-current.html
 ```
 tsung -kf tsimple.xml start
 ```
